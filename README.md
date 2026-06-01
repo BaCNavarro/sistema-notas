@@ -333,7 +333,7 @@ if __name__ == '__main__':
 
 ## Autor
 
-**Bárbara Crisóstomo Navarro Cruz**
+**Bárbara Crisóstomo Navarro**
 Sistemas de Informação (Bacharelado) — Programação de Computadores
 
 ---
